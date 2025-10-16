@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+message Person {
+  string name = 1;
+  float height = 2;
+  repeated int32 luck_numbers = 3;
+}
